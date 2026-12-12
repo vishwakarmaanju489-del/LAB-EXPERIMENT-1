@@ -7,7 +7,7 @@
 body {
     background: #0d1729;
     color: #edf4ff;
-    font-family:monospace;
+    font-family: monospace;
     min-height: 100vh;
 }
 
@@ -95,6 +95,7 @@ button {
 button:hover {
     background: #1765c3;
 }
+
 .page {
     padding: 35px 5%;
 }
@@ -105,7 +106,7 @@ button:hover {
 
 .rstatus-grid {
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 16px;
     margin-bottom: 30px;
 }
@@ -117,50 +118,48 @@ button:hover {
     padding: 22px;
     transition: 0.2s;
 }
-.rstatus-card:hover{
+
+.rstatus-card:hover {
     border-color: #438cff;
     transform: translateY(-3px);
 }
 
-.rstatus-card span{
+.rstatus-card span {
     color: #91a8c5;
     font-size: 10px;
     letter-spacing: 1px;
     font-weight: bold;
 }
 
-.rstatus-card h2{
+.rstatus-card h2 {
     color: #47e25e;
     font-size: 29px;
     margin: 14px 0 8px;
 }
 
-.rstatus-card p{
+.rstatus-card p {
     color: #91a8c5;
     font-size: 12px;
 }
-.section-heading
-{
+
+.section-heading {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 20px;
 }
 
-.section-heading h2
-{
+.section-heading h2 {
     font-size: 26px;
     margin-bottom: 8px;
 }
 
-.section-heading p
-{
+.section-heading p {
     color: #91a8c5;
 }
 
-.live-tag
-{
-    color:#39d6a0;
+.live-tag {
+    color: #39d6a0;
     background: #12382f;
     padding: 9px 13px;
     border-radius: 20px;
@@ -168,21 +167,16 @@ button:hover {
     white-space: nowrap;
 }
 
-.panel
-{
+.panel {
     padding: 22px;
     margin-bottom: 20px;
     min-width: 0;
-    border: 1px solid #2a4262;
-    border-radius: 7px;
-    background-color: #324a63;
-     background: #14243a;
+    background: #14243a;
     border: 1px solid #2a4262;
     border-radius: 12px;
 }
 
-.panel-title
-{
+.panel-title {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -190,20 +184,17 @@ button:hover {
     margin-bottom: 20px;
 }
 
-.panel-title h2, .panel h2
-{
+.panel-title h2, .panel h2 {
     font-size: 17px;
     margin-bottom: 7px;
 }
 
-.panel-title p
-{
+.panel-title p {
     color: #91a8c5;
     font-size: 12px;
 }
 
-#rover-search
-{
+#rover-search {
     background: #0b1627;
     border: 1px solid #2a4262;
     color: white;
@@ -211,53 +202,82 @@ button:hover {
     border-radius: 7px;
 }
 
-.table-container
-{
+.table-container {
     width: 100%;
     overflow-x: auto;
 }
-table
-{
+
+table {
     width: 100%;
     min-width: 850px;
     border-collapse: collapse;
 }
 
-th,td 
-{
+th, td {
     padding: 14px 12px;
     border-bottom: 1px solid #2a4262;
     text-align: left;
     font-size: 12px;
 }
 
-th
-{
-    color:#91a8c5;
+th {
+    color: #91a8c5;
     font-size: 10px;
     letter-spacing: 1px;
 }
 
-td
-{
+td {
     color: #dce8f8;
 }
 
-tbody tr
-{
+tbody tr {
     cursor: pointer;
 }
 
-tbody tr:hover
-{
-    background: #1b304b
+tbody tr:hover {
+    background: #1b304b;
 }
 
-tbody tr.selected-row
-{
+tbody tr.selected-row {
     background: #254568;
     outline: 1px solid #438cff;
 }
 
+.table-note {
+    margin-top: 12px;
+    font-size: 11px;
+}
 
+/* Rover Photo & Video Grid */
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
 
+.media-card {
+    margin-bottom: 0;
+}
+
+.media-box {
+    width: 100%;
+    height: 320px;
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.media-box img,
+.media-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+}
